@@ -1,4 +1,3 @@
-
 # Study Group Finder
 
 An interactive platform that helps students find and connect with study groups.
